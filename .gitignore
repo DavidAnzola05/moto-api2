@@ -1,0 +1,16 @@
+# Ignorar entornos virtuales
+venv/
+ENV/
+
+# Ignorar caché Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar bases de datos
+*.sqlite3
+
+# Ignorar archivos basura SO
+.DS_Store
+Thumbs.db
